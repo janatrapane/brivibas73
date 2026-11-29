@@ -125,6 +125,7 @@ footer{padding-block:28px calc(96px + env(safe-area-inset-bottom,0px));color:var
 .lb .x{top:calc(env(safe-area-inset-top,0px) + 12px);right:14px}
 .lb .pv{left:12px;top:50%;transform:translateY(-50%)}
 .lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+.lb .dl{top:calc(env(safe-area-inset-top,0px) + 12px);right:70px;display:flex;align-items:center;justify-content:center;text-decoration:none}
 .lb .cnt{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);left:0;right:0;text-align:center;color:#ddd;font-size:.82rem}
 
 @media (max-width:960px){
@@ -299,7 +300,7 @@ footer{padding-block:28px calc(96px + env(safe-area-inset-bottom,0px));color:var
       <div class="label" data-i="g_l">Bildes</div>
       <h2 style="font-size:clamp(1.9rem,3.2vw,2.7rem);margin:10px 0 28px" data-i="g_h">Visas bildes</h2>
       <div class="gal" id="gal"></div>
-      <p style="margin-top:22px"><a class="btn line sm" href="https://www.google.com/maps/search/?api=1&query=Br%C4%ABv%C4%ABbas+iela+73%2C+R%C4%ABga" target="_blank" rel="noopener" data-i="map">Atrašanās vieta kartē ↗</a></p>
+      <p style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn line sm" href="https://www.google.com/maps/search/?api=1&query=Br%C4%ABv%C4%ABbas+iela+73%2C+R%C4%ABga" target="_blank" rel="noopener" data-i="map">Atrašanās vieta kartē ↗</a> <a class="btn line sm" href="Brivibas73-12_bildes.zip" download data-i="dlall">Lejupielādēt visas bildes (ZIP, 5 MB)</a></p>
     </div>
   </section>
 
@@ -325,6 +326,7 @@ footer{padding-block:28px calc(96px + env(safe-area-inset-bottom,0px));color:var
   <img id="lbImg" alt="">
   <button class="ctl nx" type="button" id="lbN">›</button>
   <div class="cnt" id="lbC"></div>
+  <a class="ctl dl" id="lbD" href="#" download aria-label="Download">⤓</a>
 </div>
 
 <script>
@@ -351,7 +353,7 @@ x_l:"Skaitļi",x_h:"Cik maksā dzīvot",x1_h:"Īres maksa",x1_a:"Mēnesī",x1_av
 x2_h:"Apsaimniekošana",x2_a:"Vasarā (jūlijs)",x2_b:"Ziemā (janvāris)",x2_p:"Pēc 2026. gada apsaimniekotāja rēķiniem. Iekļauta apsaimniekošana, remonta fonds, atkritumi, ūdens pēc skaitītājiem un ziemā apkures daļa (~28 €).",
 x3_h:"Gāze un elektrība",x3_big:"~200 €",x3_a:"Komunālie kopā vidēji mēnesī",x3_av:"gada vidējais",x3_b:"Gāze ziemā",x3_bv:"~80–230 €",x3_c:"Gāze vasarā",x3_cv:"~10–20 €",
 x3_p:"Gāze un elektrība pēc skaitītājiem. Gāzes summas pēc 2025./26. gada rēķiniem; ziemā rēķins atkarīgs no tā, cik silti turat.",
-g_l:"Bildes",g_h:"Visas bildes",map:"Atrašanās vieta kartē ↗",k_l:"Apskate",k_h:"Piesakiet apskati",k_p:"Izīrē īpašnieks. Zvaniet vai rakstiet, lai vienotos par laiku. Atbildēsim latviski, angliski vai krieviski.",
+g_l:"Bildes",g_h:"Visas bildes",map:"Atrašanās vieta kartē ↗",dlall:"Lejupielādēt visas bildes (ZIP, 5 MB)",dl:"Lejupielādēt bildi",k_l:"Apskate",k_h:"Piesakiet apskati",k_p:"Izīrē īpašnieks. Zvaniet vai rakstiet, lai vienotos par laiku. Atbildēsim latviski, angliski vai krieviski.",
 k_t:"Tālrunis",k_e:"E-pasts",copy:"Kopēt",copied:"Nokopēts",foot:"Īres maksa 1 250 €/mēn. + komunālie. Platība pēc īpašuma dokumentiem.",
 alt:{b01:"Garderobe ar plauktiem",b02:"Otrā istaba",b03:"Otrā istaba ar darba galdu",b04:"Garderobe",b05:"Guļamistaba",b06:"Gaitenis",b07:"Gaitenis ar spoguļu bīdāmajām durvīm",b08:"Viesistaba un bāra lete",b09:"Bāra lete un virtuve",b10:"Viesistaba no virtuves puses",b11:"Viesistaba ar stūra dīvānu",b12:"Ēdamzona pie loga",b13:"Ēdamzona un plauktu siena",b14:"Viesistaba ar skatu uz virtuvi",b15:"Guļamistaba ar divguļamo gultu",b16:"Vannas istaba ar stūra vannu",b17:"Vannas istaba",b18:"Dubultā izlietne",b19:"Otrā vannas istaba ar dušu",b20:"Otrā vannas istaba",b21:"Saimniecības telpa ar gāzes katlu",b22:"Saimniecības telpa",b23:"Garderobe"},close:"Aizvērt",prev:"Iepriekšējā",next:"Nākamā"},
 en:{n1:"Apartment",n2:"Details",n4:"Costs",n5:"Photos",cta:"Book a viewing",cta2:"Book a viewing",cta3:"See photos",cta4:"Book a viewing",
@@ -374,7 +376,7 @@ x_l:"Numbers",x_h:"What it costs to live here",x1_h:"Rent",x1_a:"Per month",x1_a
 x2_h:"Building management",x2_a:"Summer (July)",x2_b:"Winter (January)",x2_p:"From the building manager's 2026 invoices. Includes management, repair fund, waste, metered water and, in winter, a heating share (~€28).",
 x3_h:"Gas and electricity",x3_big:"~€200",x3_a:"All utilities, monthly average",x3_av:"year average",x3_b:"Gas in winter",x3_bv:"~€80–230",x3_c:"Gas in summer",x3_cv:"~€10–20",
 x3_p:"Gas and electricity by meter. Gas figures from 2025/26 bills; the winter bill depends on how warm you keep it.",
-g_l:"Photos",g_h:"All photos",map:"Location on the map ↗",k_l:"Viewing",k_h:"Book a viewing",k_p:"Let by the owner. Call or write to arrange a time. We reply in Latvian, English or Russian.",
+g_l:"Photos",g_h:"All photos",map:"Location on the map ↗",dlall:"Download all photos (ZIP, 5 MB)",dl:"Download photo",k_l:"Viewing",k_h:"Book a viewing",k_p:"Let by the owner. Call or write to arrange a time. We reply in Latvian, English or Russian.",
 k_t:"Phone",k_e:"Email",copy:"Copy",copied:"Copied",foot:"Rent €1,250/month + utilities. Area from the property documents.",
 alt:{b01:"Walk-in wardrobe with shelving",b02:"Second room",b03:"Second room with desk",b04:"Wardrobe",b05:"Bedroom",b06:"Hallway",b07:"Hallway with mirrored sliding doors",b08:"Living room and bar counter",b09:"Bar counter and kitchen",b10:"Living room seen from the kitchen",b11:"Living room with corner sofa",b12:"Dining area by the window",b13:"Dining area and shelving wall",b14:"Living room looking towards the kitchen",b15:"Bedroom with double bed",b16:"Bathroom with corner bath",b17:"Bathroom",b18:"Double washbasin",b19:"Second bathroom with shower",b20:"Second bathroom",b21:"Utility room with gas boiler",b22:"Utility room",b23:"Wardrobe"},close:"Close",prev:"Previous",next:"Next"},
 ru:{n1:"Квартира",n2:"Детали",n4:"Расходы",n5:"Фото",cta:"Записаться на просмотр",cta2:"Записаться на просмотр",cta3:"Смотреть фото",cta4:"Просмотр",
@@ -397,7 +399,7 @@ x_l:"Цифры",x_h:"Сколько стоит жить",x1_h:"Аренда",x1
 x2_h:"Обслуживание дома",x2_a:"Летом (июль)",x2_b:"Зимой (январь)",x2_p:"По счетам управляющего за 2026 год. Включены обслуживание, ремонтный фонд, мусор, вода по счётчикам и зимой доля отопления (~28 €).",
 x3_h:"Газ и электричество",x3_big:"~200 €",x3_a:"Все коммунальные, в среднем в месяц",x3_av:"среднее за год",x3_b:"Газ зимой",x3_bv:"~80–230 €",x3_c:"Газ летом",x3_cv:"~10–20 €",
 x3_p:"Газ и электричество по счётчикам. Суммы за газ по счетам 2025/26 года; зимний счёт зависит от того, насколько тепло вы держите.",
-g_l:"Фото",g_h:"Все фото",map:"Расположение на карте ↗",k_l:"Просмотр",k_h:"Запишитесь на просмотр",k_p:"Сдаёт собственник. Звоните или пишите, чтобы договориться о времени. Отвечаем на латышском, английском и русском.",
+g_l:"Фото",g_h:"Все фото",map:"Расположение на карте ↗",dlall:"Скачать все фото (ZIP, 5 МБ)",dl:"Скачать фото",k_l:"Просмотр",k_h:"Запишитесь на просмотр",k_p:"Сдаёт собственник. Звоните или пишите, чтобы договориться о времени. Отвечаем на латышском, английском и русском.",
 k_t:"Телефон",k_e:"Эл. почта",copy:"Копировать",copied:"Скопировано",foot:"Аренда 1 250 €/мес. + коммунальные. Площадь по документам собственности.",
 alt:{b01:"Гардеробная с полками",b02:"Вторая комната",b03:"Вторая комната с рабочим столом",b04:"Гардероб",b05:"Спальня",b06:"Коридор",b07:"Коридор с зеркальными раздвижными дверями",b08:"Гостиная и барная стойка",b09:"Барная стойка и кухня",b10:"Гостиная со стороны кухни",b11:"Гостиная с угловым диваном",b12:"Столовая у окна",b13:"Столовая и стена с полками",b14:"Гостиная с видом на кухню",b15:"Спальня с двуспальной кроватью",b16:"Ванная с угловой ванной",b17:"Ванная",b18:"Двойная раковина",b19:"Второй санузел с душем",b20:"Второй санузел",b21:"Хозяйственное помещение с газовым котлом",b22:"Хозяйственное помещение",b23:"Гардероб"},close:"Закрыть",prev:"Предыдущая",next:"Следующая"}
 };
@@ -405,15 +407,15 @@ let lang="lv";
 const gal=document.getElementById("gal");
 G.forEach(k=>{const b=document.createElement("button");b.type="button";b.className="shot";b.dataset.g=k;
   const im=document.createElement("img");im.src=SRC(k);im.loading="lazy";im.dataset.k=k;b.appendChild(im);gal.appendChild(b);});
-const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),lbC=document.getElementById("lbC"),lbX=document.getElementById("lbX"),lbP=document.getElementById("lbP"),lbN=document.getElementById("lbN");
+const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),lbC=document.getElementById("lbC"),lbX=document.getElementById("lbX"),lbP=document.getElementById("lbP"),lbN=document.getElementById("lbN"),lbD=document.getElementById("lbD");
 function apply(l){lang=l;const d=T[l];document.documentElement.lang=l;
   document.querySelectorAll("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(v!=null)el.textContent=v;});
   document.querySelectorAll("img[data-k]").forEach(im=>{im.alt=d.alt[im.dataset.k]||"";im.parentElement.setAttribute("aria-label",im.alt);});
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===l)));
-  lbX.setAttribute("aria-label",d.close);lbP.setAttribute("aria-label",d.prev);lbN.setAttribute("aria-label",d.next);
+  lbX.setAttribute("aria-label",d.close);lbP.setAttribute("aria-label",d.prev);lbN.setAttribute("aria-label",d.next);lbD.setAttribute("aria-label",d.dl);lbD.title=d.dl;
   try{localStorage.setItem("b73lang",l)}catch(e){}}
 let cur=0,last=null;
-function show(){const k=G[cur];lbImg.src=SRC(k);lbImg.alt=T[lang].alt[k]||"";lbC.textContent=`${cur+1} / ${G.length} · `+lbImg.alt;}
+function show(){const k=G[cur];lbImg.src=SRC(k);lbD.href=SRC(k);lbD.setAttribute("download",`Brivibas73-12_${k}.jpg`);lbImg.alt=T[lang].alt[k]||"";lbC.textContent=`${cur+1} / ${G.length} · `+lbImg.alt;}
 function open(k){last=document.activeElement;cur=Math.max(0,G.indexOf(k));show();lb.hidden=false;lbX.focus();}
 function close(){lb.hidden=true;if(last)last.focus();}
 document.addEventListener("click",e=>{const b=e.target.closest(".shot[data-g]");if(b){open(b.dataset.g);}});

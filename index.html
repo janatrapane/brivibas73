@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brīvības 73 dz. 12</title>
+<meta name="description" content="Izīrē 3 istabu dzīvokli 113,9 m² ar 2 vannas istabām, Brīvības iela 73, Rīgas centrs. 1 250 €/mēn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#FBFAF8; --alt:#F1EEEA; --ink:#1A1C1D; --muted:#646A6C; --line:#DEDAD4;
+  --accent:#9B2F28; --accent-ink:#FFFFFF; --shade:rgba(16,18,19,.93);
+  --serif:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:"Manrope","Segoe UI","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131415; --alt:#1B1D1E; --ink:#ECE9E4; --muted:#A1A6A7; --line:#2E3132;
+    --accent:#E0857C; --accent-ink:#1A0F0E; --shade:rgba(6,7,8,.95); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131415; --alt:#1B1D1E; --ink:#ECE9E4; --muted:#A1A6A7; --line:#2E3132;
+  --accent:#E0857C; --accent-ink:#1A0F0E; --shade:rgba(6,7,8,.95); color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:clamp(16px,4vw,48px)}
+.narrow{max-width:760px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;text-wrap:balance;letter-spacing:.005em}
+.label{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+img{display:block;max-width:100%}
+
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:12px}
+.brand{font-family:var(--serif);font-size:1.25rem;font-weight:600;white-space:nowrap;text-decoration:none}
+.bar nav{display:flex;gap:22px;font-size:.85rem}
+.bar nav a{text-decoration:none;color:var(--muted)}
+.bar nav a:hover{color:var(--ink)}
+.right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;gap:2px}
+.lang button{font:600 .72rem/1 var(--sans);letter-spacing:.08em;padding:8px 8px;background:none;border:0;color:var(--muted);cursor:pointer;border-bottom:1px solid transparent}
+.lang button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:600 .86rem/1 var(--sans);letter-spacing:.02em;padding:14px 22px;background:var(--accent);color:var(--accent-ink);text-decoration:none;border:0;cursor:pointer;white-space:nowrap;border-radius:2px}
+.btn.line{background:none;color:var(--ink);border:1px solid var(--ink)}
+.btn.sm{padding:10px 14px;font-size:.8rem}
+
+.hero{position:relative}
+.hero .shot img{width:100%;height:clamp(340px,58vw,760px);aspect-ratio:auto;object-fit:cover;object-position:50% 58%}
+.hero-card{position:relative;margin:-110px auto 0;max-width:1200px;padding-inline:clamp(16px,4vw,48px)}
+.hero-card > div{background:var(--bg);padding:clamp(22px,3.4vw,40px) clamp(20px,3.4vw,44px) 0;max-width:780px}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.4rem);line-height:1.02;margin:12px 0 18px}
+.hero .sub{font-size:1.05rem;color:var(--muted);margin:0 0 22px;max-width:40em}
+.priceline{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 22px;margin-bottom:22px}
+.priceline strong{font-family:var(--serif);font-size:clamp(2rem,3.6vw,2.8rem);font-weight:600;font-variant-numeric:lining-nums tabular-nums}
+.priceline span{color:var(--muted);font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 26px;padding:0;list-style:none;font-size:.84rem;font-weight:600}
+.chips li::before{content:"✓";color:var(--accent);margin-right:6px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+
+.spec{display:grid;grid-template-columns:repeat(6,1fr);margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--ink)}
+.spec div{padding:18px 16px 0 0}
+.spec b{display:block;font-family:var(--serif);font-weight:600;font-size:1.8rem;line-height:1.1;font-variant-numeric:lining-nums}
+.spec small{color:var(--muted);font-size:.8rem}
+
+section{padding-block:clamp(56px,8vw,112px)}
+.intro p{font-family:var(--serif);font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.35;margin:18px 0 0}
+
+.chapter{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(16px,2.4vw,32px);align-items:center}
+.chapter + .chapter{margin-top:clamp(56px,8vw,110px)}
+.chapter .ph{grid-column:1 / span 8}
+.chapter .tx{grid-column:9 / span 4}
+.chapter.flip .ph{grid-column:5 / span 8;order:2}
+.chapter.flip .tx{grid-column:1 / span 4;order:1}
+.chapter h2{font-size:clamp(1.9rem,3.2vw,2.7rem);margin:10px 0 14px}
+.chapter p{margin:0 0 12px;color:var(--muted);max-width:40ch}
+.shot{border:0;padding:0;background:var(--line);cursor:zoom-in;width:100%;display:block;overflow:hidden}
+.shot img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s ease}
+.shot:hover img{transform:scale(1.02)}
+/* trio: one tall photo + two stacked (photos are portrait) */
+.trio{display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,1.2vw,14px);aspect-ratio:5/4}
+.trio .shot:first-child{grid-row:1 / 3}
+.trio .shot{height:100%;min-height:0}
+.trio .shot img{height:100%;aspect-ratio:auto}
+
+.alt{background:var(--alt)}
+.details{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,5vw,72px)}
+.details h2{font-size:clamp(1.9rem,3.2vw,2.7rem);margin-top:10px}
+.dl{margin:0;display:grid;grid-template-columns:170px 1fr}
+.dl dt,.dl dd{margin:0;padding:13px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.dl dt{color:var(--muted);font-size:.85rem;padding-right:14px}
+
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,3vw,40px)}
+.nums > div{border-top:1px solid var(--ink);padding-top:18px}
+.nums h3{font-size:1.5rem;margin-bottom:12px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:8px 14px;font-size:.93rem;font-variant-numeric:tabular-nums}
+.kv span:nth-child(odd){color:var(--muted)}
+.kv span:nth-child(even){text-align:right;font-weight:600}
+.nums p{font-size:.84rem;color:var(--muted);margin:14px 0 0}
+.nums .big{font-family:var(--serif);font-size:2.4rem;font-weight:600;line-height:1;margin:4px 0 8px;font-variant-numeric:lining-nums}
+
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1.2vw,14px)}
+
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,72px);align-items:end}
+.contact h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin:10px 0 14px}
+.contact p{color:var(--muted);margin:0;max-width:34em}
+.cline{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--ink);padding:16px 0}
+.cline:last-child{border-bottom:1px solid var(--ink)}
+.cline small{display:block;color:var(--muted);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+.cline b{font-family:var(--serif);font-size:1.5rem;font-weight:600;user-select:all;word-break:break-all}
+.cline button{font:600 .76rem/1 var(--sans);background:none;color:var(--ink);border:1px solid var(--line);padding:9px 12px;cursor:pointer;border-radius:2px}
+footer{padding-block:28px calc(96px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+
+.mcta{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:none;align-items:center;justify-content:space-between;gap:12px}
+.mcta strong{font-family:var(--serif);font-size:1.45rem;font-weight:600}
+
+.lb[hidden]{display:none!important}
+.lb{position:fixed;inset:0;z-index:60;background:var(--shade);display:flex;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 58px) 16px calc(env(safe-area-inset-bottom,0px) + 58px)}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb .ctl{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+.lb .x{top:calc(env(safe-area-inset-top,0px) + 12px);right:14px}
+.lb .pv{left:12px;top:50%;transform:translateY(-50%)}
+.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+.lb .cnt{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);left:0;right:0;text-align:center;color:#ddd;font-size:.82rem}
+
+@media (max-width:960px){
+  .bar nav{display:none}
+  .spec{grid-template-columns:repeat(3,1fr)}
+  .spec div:nth-child(n+4){border-top:1px solid var(--line);margin-top:14px}
+  .chapter .ph,.chapter .tx,.chapter.flip .ph,.chapter.flip .tx{grid-column:1 / -1;order:0}
+  .details,.contact{grid-template-columns:1fr}
+  .nums{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr 1fr 1fr}
+  .hero-card{margin-top:-60px}
+}
+@media (max-width:600px){
+  .right .btn.sm{display:none}
+  .mcta{display:flex}
+  .dl{grid-template-columns:1fr}
+  .dl dt{border-bottom:0;padding-bottom:0}
+  .hero-card{margin-top:0}
+  .hero-card > div{padding-inline:0}
+  .gal{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){.shot img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Brīvības 73</a>
+    <nav>
+      <a href="#dzivoklis" data-i="n1">Dzīvoklis</a>
+      <a href="#detalas" data-i="n2">Detaļas</a>
+      <a href="#skaitli" data-i="n4">Izmaksas</a>
+      <a href="#bildes" data-i="n5">Bildes</a>
+    </nav>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Valoda / Language / Язык">
+        <button type="button" data-l="lv" aria-pressed="true">LV</button>
+        <button type="button" data-l="en" aria-pressed="false">EN</button>
+        <button type="button" data-l="ru" aria-pressed="false">RU</button>
+      </div>
+      <a class="btn sm" href="#kontakti" data-i="cta">Pieteikt apskati</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <button type="button" class="shot" data-g="b14"><img src="img/b14.jpg" alt="" data-k="b14"></button>
+    <div class="hero-card">
+      <div>
+        <div class="label" data-i="eyebrow">Izīrē · Rīga, Centrs · Brīvības iela 73</div>
+        <h1 data-i="h1">Plašs dzīvoklis ar divām vannas istabām blakus Dailes teātrim</h1>
+        <p class="sub" data-i="sub">113,9 m², trešais stāvs. Liela viesistaba ar atvērtu virtuvi un bāra leti, divas guļamistabas, garderobe un saimniecības telpa. Mēbelēts un aprīkots.</p>
+        <div class="priceline"><strong data-i="price">1 250 €/mēn.</strong><span data-i="pm2">+ komunālie · ~11 €/m²</span></div>
+        <ul class="chips">
+          <li data-i="c1">Izīrē īpašnieks</li><li data-i="c2">Bez komisijas</li><li data-i="c3">Mēbelēts</li><li data-i="c4">Brīvs uzreiz</li>
+        </ul>
+        <div class="cta"><a class="btn" href="#kontakti" data-i="cta2">Pieteikt apskati</a><a class="btn line" href="#bildes" data-i="cta3">Skatīt bildes</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="spec">
+      <div><b>113,9 m²</b><small data-i="s1">kopējā platība</small></div>
+      <div><b>3</b><small data-i="s2">istabas</small></div>
+      <div><b>2</b><small data-i="s3">vannas istabas</small></div>
+      <div><b>3.</b><small data-i="s4">stāvs, bez lifta</small></div>
+      <div><b data-i="s5v">Gāze</b><small data-i="s5">individuālā apkure</small></div>
+      <div><b data-i="s6v">Brīvs</b><small data-i="s6">var ievākties uzreiz</small></div>
+    </div>
+  </div>
+
+  <section class="wrap intro narrow" style="margin-inline:auto">
+    <div class="label" data-i="int_l">Par dzīvokli</div>
+    <p data-i="int_p">Gaišs, plašs dzīvoklis pirmskara namā pašā Rīgas centrā. Zivju asaku parkets, augsti griesti, balta ķieģeļu siena un daudz vietas. Mēbeles un tehnika jau ir, atliek ievākties.</p>
+  </section>
+
+  <section id="dzivoklis" class="wrap" style="padding-top:0">
+    <div class="chapter">
+      <div class="ph trio">
+        <button type="button" class="shot" data-g="b11"><img src="img/b11.jpg" alt="" data-k="b11" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b08"><img src="img/b08.jpg" alt="" data-k="b08" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b10"><img src="img/b10.jpg" alt="" data-k="b10" loading="lazy"></button>
+      </div>
+      <div class="tx"><div class="label" data-i="ch1_l">01 · Viesistaba</div><h2 data-i="ch1_h">Viena liela telpa dzīvei</h2>
+        <p data-i="ch1_p">Viesistaba, ēdamzona un virtuve ir vienā gaišā telpā ar logiem uz ielu. Liels stūra dīvāns, plauktu siena un vieta, kur uzņemt ciemiņus.</p></div>
+    </div>
+
+    <div class="chapter flip">
+      <div class="ph trio">
+        <button type="button" class="shot" data-g="b12"><img src="img/b12.jpg" alt="" data-k="b12" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b09"><img src="img/b09.jpg" alt="" data-k="b09" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b13"><img src="img/b13.jpg" alt="" data-k="b13" loading="lazy"></button>
+      </div>
+      <div class="tx"><div class="label" data-i="ch2_l">02 · Virtuve un ēdamzona</div><h2 data-i="ch2_h">Bāra lete un ēdamgalds</h2>
+        <p data-i="ch2_p">Atvērta virtuve ar bāra leti un augstajiem krēsliem. Blakus ēdamgalds pie loga. Virtuve ir aprīkota ar tehniku.</p></div>
+    </div>
+
+    <div class="chapter">
+      <div class="ph trio">
+        <button type="button" class="shot" data-g="b05"><img src="img/b05.jpg" alt="" data-k="b05" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b15"><img src="img/b15.jpg" alt="" data-k="b15" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b03"><img src="img/b03.jpg" alt="" data-k="b03" loading="lazy"></button>
+      </div>
+      <div class="tx"><div class="label" data-i="ch3_l">03 · Guļamistabas</div><h2 data-i="ch3_h">Divas atsevišķas istabas</h2>
+        <p data-i="ch3_p">Guļamistaba ar divguļamo gultu un otrā istaba, ko var izmantot kā guļamistabu vai kabinetu. Blakus garderobe ar plauktiem.</p></div>
+    </div>
+
+    <div class="chapter flip">
+      <div class="ph trio">
+        <button type="button" class="shot" data-g="b16"><img src="img/b16.jpg" alt="" data-k="b16" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b18"><img src="img/b18.jpg" alt="" data-k="b18" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b19"><img src="img/b19.jpg" alt="" data-k="b19" loading="lazy"></button>
+      </div>
+      <div class="tx"><div class="label" data-i="ch4_l">04 · Vannas istabas</div><h2 data-i="ch4_h">Divas vannas istabas</h2>
+        <p data-i="ch4_p">Viena ar stūra vannu, bidē un dubulto izlietni, otra ar dušu un tualeti. Rītos nav jāgaida rindā.</p></div>
+    </div>
+
+    <div class="chapter">
+      <div class="ph trio">
+        <button type="button" class="shot" data-g="b07"><img src="img/b07.jpg" alt="" data-k="b07" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b01"><img src="img/b01.jpg" alt="" data-k="b01" loading="lazy"></button>
+        <button type="button" class="shot" data-g="b21"><img src="img/b21.jpg" alt="" data-k="b21" loading="lazy"></button>
+      </div>
+      <div class="tx"><div class="label" data-i="ch5_l">05 · Glabāšana</div><h2 data-i="ch5_h">Vieta mantām</h2>
+        <p data-i="ch5_p">Gaitenis ar spoguļu bīdāmajām durvīm, garderobe ar plauktiem un saimniecības telpa ar veļas mašīnu, žāvētāju un gāzes katlu.</p></div>
+    </div>
+  </section>
+
+  <section id="detalas" class="alt">
+    <div class="wrap details">
+      <div><div class="label" data-i="d_l">Detaļas</div><h2 data-i="d_h">Viss, kas jāzina pirms apskates</h2></div>
+      <dl class="dl">
+        <dt data-i="k1">Adrese</dt><dd data-i="v1">Brīvības iela 73, dz. 12, Rīga (Centrs)</dd>
+        <dt data-i="k2">Platība</dt><dd data-i="v2">113,9 m², 3. stāvs, ēkā nav lifta</dd>
+        <dt data-i="k3">Plānojums</dt><dd data-i="v3">3 istabas: viesistaba ar atvērtu virtuvi un 2 guļamistabas; 2 vannas istabas, garderobe, saimniecības telpa, gaitenis</dd>
+        <dt data-i="k4">Nams</dt><dd data-i="v4">Pirmskara mūra nams, vēsturiska kāpņutelpa, ieeja no pagalma. Blakus Dailes teātris</dd>
+        <dt data-i="k5">Apdare</dt><dd data-i="v5">Zivju asaku parkets, augsti griesti, balta ķieģeļu siena viesistabā</dd>
+        <dt data-i="k6">Apkure</dt><dd data-i="v6">Individuālā gāzes apkure ar savu katlu: temperatūru un rēķinu regulē pats</dd>
+        <dt data-i="k7">Mēbeles</dt><dd data-i="v7">Mēbelēts un aprīkots: virtuves tehnika, veļas mašīna, žāvētājs</dd>
+        <dt data-i="k8">Pieejamība</dt><dd data-i="v8">Brīvs, var ievākties uzreiz</dd>
+        <dt data-i="k9">Termiņš</dt><dd data-i="v9">Ilgtermiņa īre, no 12 mēnešiem</dd>
+        <dt data-i="k10">Drošības nauda</dt><dd data-i="v10">Viena mēneša īres maksa</dd>
+        <dt data-i="k11">Mājdzīvnieki</dt><dd data-i="v11">Pēc vienošanās</dd>
+        <dt data-i="k12">Darījums</dt><dd data-i="v12">Izīrē īpašnieks bez starpniekiem, bez komisijas</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="skaitli" class="wrap">
+    <div class="label" data-i="x_l">Skaitļi</div>
+    <h2 style="font-size:clamp(1.9rem,3.2vw,2.7rem);margin:10px 0 32px" data-i="x_h">Cik maksā dzīvot</h2>
+    <div class="nums">
+      <div><h3 data-i="x1_h">Īres maksa</h3>
+        <div class="big">1 250 €</div>
+        <div class="kv"><span data-i="x1_a">Mēnesī</span><span data-i="x1_av">+ komunālie</span><span data-i="x1_b">Drošības nauda</span><span data-i="x1_bv">1 250 €</span></div>
+        <p data-i="x1_p">Komisijas nav: izīrē īpašnieks.</p></div>
+      <div><h3 data-i="x2_h">Apsaimniekošana</h3>
+        <div class="kv"><span data-i="x2_a">Vasarā (jūlijs)</span><span>88 €</span><span data-i="x2_b">Ziemā (janvāris)</span><span>130 €</span></div>
+        <p data-i="x2_p">Pēc 2026. gada apsaimniekotāja rēķiniem. Iekļauts ūdens, atkritumi, kāpņutelpas elektrība un remonta fonds.</p></div>
+      <div><h3 data-i="x3_h">Gāze un elektrība</h3>
+        <div class="big" data-i="x3_big">~200 €</div>
+        <div class="kv"><span data-i="x3_a">Komunālie kopā vidēji mēnesī</span><span data-i="x3_av">gada vidējais</span><span data-i="x3_b">Gāze ziemā</span><span data-i="x3_bv">~80–230 €</span><span data-i="x3_c">Gāze vasarā</span><span data-i="x3_cv">~10–20 €</span></div>
+        <p data-i="x3_p">Gāze un elektrība pēc skaitītājiem. Gāzes summas pēc 2024./25. gada rēķiniem; ziemā rēķins atkarīgs no tā, cik silti turat.</p></div>
+    </div>
+  </section>
+
+  <section id="bildes" class="alt">
+    <div class="wrap">
+      <div class="label" data-i="g_l">Bildes</div>
+      <h2 style="font-size:clamp(1.9rem,3.2vw,2.7rem);margin:10px 0 28px" data-i="g_h">Visas bildes</h2>
+      <div class="gal" id="gal"></div>
+      <p style="margin-top:22px"><a class="btn line sm" href="https://www.google.com/maps/search/?api=1&query=Br%C4%ABv%C4%ABbas+iela+73%2C+R%C4%ABga" target="_blank" rel="noopener" data-i="map">Atrašanās vieta kartē ↗</a></p>
+    </div>
+  </section>
+
+  <section id="kontakti">
+    <div class="wrap contact">
+      <div><div class="label" data-i="k_l">Apskate</div><h2 data-i="k_h">Piesakiet apskati</h2>
+        <p data-i="k_p">Izīrē īpašnieks. Zvaniet vai rakstiet, lai vienotos par laiku. Atbildēsim latviski, angliski vai krieviski.</p></div>
+      <div>
+        <div class="cline"><div><small data-i="k_t">Tālrunis</small><b id="phone">+371 20 001 069</b></div><button type="button" data-copy="phone" data-i="copy">Kopēt</button></div>
+        <div class="cline"><div><small data-i="k_e">E-pasts</small><b id="mail">residency.eu@gmail.com</b></div><button type="button" data-copy="mail" data-i="copy">Kopēt</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap" data-i="foot">Īres maksa 1 250 €/mēn. + komunālie. Platība pēc īpašuma dokumentiem.</div></footer>
+
+<div class="mcta"><strong data-i="price2">1 250 €/mēn.</strong><a class="btn sm" href="#kontakti" data-i="cta4">Pieteikt apskati</a></div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true">
+  <button class="ctl x" type="button" id="lbX">✕</button>
+  <button class="ctl pv" type="button" id="lbP">‹</button>
+  <img id="lbImg" alt="">
+  <button class="ctl nx" type="button" id="lbN">›</button>
+  <div class="cnt" id="lbC"></div>
+</div>
+
+<script>
+const G=["b14","b11","b08","b10","b12","b09","b13","b05","b15","b02","b03","b16","b17","b18","b19","b20","b07","b06","b01","b04","b23","b21","b22"];
+const SRC=k=>`img/${k}.jpg`;
+const T={
+lv:{n1:"Dzīvoklis",n2:"Detaļas",n4:"Izmaksas",n5:"Bildes",cta:"Pieteikt apskati",cta2:"Pieteikt apskati",cta3:"Skatīt bildes",cta4:"Pieteikt apskati",
+eyebrow:"Izīrē · Rīga, Centrs · Brīvības iela 73",h1:"Plašs dzīvoklis ar divām vannas istabām blakus Dailes teātrim",
+sub:"113,9 m², trešais stāvs. Liela viesistaba ar atvērtu virtuvi un bāra leti, divas guļamistabas, garderobe un saimniecības telpa. Mēbelēts un aprīkots.",
+price:"1 250 €/mēn.",price2:"1 250 €/mēn.",pm2:"+ komunālie · ~11 €/m²",c1:"Izīrē īpašnieks",c2:"Bez komisijas",c3:"Mēbelēts",c4:"Brīvs uzreiz",
+s1:"kopējā platība",s2:"istabas",s3:"vannas istabas",s4:"stāvs, bez lifta",s5v:"Gāze",s5:"individuālā apkure",s6v:"Brīvs",s6:"var ievākties uzreiz",
+int_l:"Par dzīvokli",int_p:"Gaišs, plašs dzīvoklis pirmskara namā pašā Rīgas centrā. Zivju asaku parkets, augsti griesti, balta ķieģeļu siena un daudz vietas. Mēbeles un tehnika jau ir, atliek ievākties.",
+ch1_l:"01 · Viesistaba",ch1_h:"Viena liela telpa dzīvei",ch1_p:"Viesistaba, ēdamzona un virtuve ir vienā gaišā telpā ar logiem uz ielu. Liels stūra dīvāns, plauktu siena un vieta, kur uzņemt ciemiņus.",
+ch2_l:"02 · Virtuve un ēdamzona",ch2_h:"Bāra lete un ēdamgalds",ch2_p:"Atvērta virtuve ar bāra leti un augstajiem krēsliem. Blakus ēdamgalds pie loga. Virtuve ir aprīkota ar tehniku.",
+ch3_l:"03 · Guļamistabas",ch3_h:"Divas atsevišķas istabas",ch3_p:"Guļamistaba ar divguļamo gultu un otrā istaba, ko var izmantot kā guļamistabu vai kabinetu. Blakus garderobe ar plauktiem.",
+ch4_l:"04 · Vannas istabas",ch4_h:"Divas vannas istabas",ch4_p:"Viena ar stūra vannu, bidē un dubulto izlietni, otra ar dušu un tualeti. Rītos nav jāgaida rindā.",
+ch5_l:"05 · Glabāšana",ch5_h:"Vieta mantām",ch5_p:"Gaitenis ar spoguļu bīdāmajām durvīm, garderobe ar plauktiem un saimniecības telpa ar veļas mašīnu, žāvētāju un gāzes katlu.",
+d_l:"Detaļas",d_h:"Viss, kas jāzina pirms apskates",k1:"Adrese",v1:"Brīvības iela 73, dz. 12, Rīga (Centrs)",k2:"Platība",v2:"113,9 m², 3. stāvs, ēkā nav lifta",
+k3:"Plānojums",v3:"3 istabas: viesistaba ar atvērtu virtuvi un 2 guļamistabas; 2 vannas istabas, garderobe, saimniecības telpa, gaitenis",
+k4:"Nams",v4:"Pirmskara mūra nams, vēsturiska kāpņutelpa, ieeja no pagalma. Blakus Dailes teātris",k5:"Apdare",v5:"Zivju asaku parkets, augsti griesti, balta ķieģeļu siena viesistabā",
+k6:"Apkure",v6:"Individuālā gāzes apkure ar savu katlu: temperatūru un rēķinu regulē pats",k7:"Mēbeles",v7:"Mēbelēts un aprīkots: virtuves tehnika, veļas mašīna, žāvētājs",
+k8:"Pieejamība",v8:"Brīvs, var ievākties uzreiz",k9:"Termiņš",v9:"Ilgtermiņa īre, no 12 mēnešiem",k10:"Drošības nauda",v10:"Viena mēneša īres maksa",k11:"Mājdzīvnieki",v11:"Pēc vienošanās",k12:"Darījums",v12:"Izīrē īpašnieks bez starpniekiem, bez komisijas",
+x_l:"Skaitļi",x_h:"Cik maksā dzīvot",x1_h:"Īres maksa",x1_a:"Mēnesī",x1_av:"+ komunālie",x1_b:"Drošības nauda",x1_bv:"1 250 €",x1_p:"Komisijas nav: izīrē īpašnieks.",
+x2_h:"Apsaimniekošana",x2_a:"Vasarā (jūlijs)",x2_b:"Ziemā (janvāris)",x2_p:"Pēc 2026. gada apsaimniekotāja rēķiniem. Iekļauts ūdens, atkritumi, kāpņutelpas elektrība un remonta fonds.",
+x3_h:"Gāze un elektrība",x3_big:"~200 €",x3_a:"Komunālie kopā vidēji mēnesī",x3_av:"gada vidējais",x3_b:"Gāze ziemā",x3_bv:"~80–230 €",x3_c:"Gāze vasarā",x3_cv:"~10–20 €",
+x3_p:"Gāze un elektrība pēc skaitītājiem. Gāzes summas pēc 2024./25. gada rēķiniem; ziemā rēķins atkarīgs no tā, cik silti turat.",
+g_l:"Bildes",g_h:"Visas bildes",map:"Atrašanās vieta kartē ↗",k_l:"Apskate",k_h:"Piesakiet apskati",k_p:"Izīrē īpašnieks. Zvaniet vai rakstiet, lai vienotos par laiku. Atbildēsim latviski, angliski vai krieviski.",
+k_t:"Tālrunis",k_e:"E-pasts",copy:"Kopēt",copied:"Nokopēts",foot:"Īres maksa 1 250 €/mēn. + komunālie. Platība pēc īpašuma dokumentiem.",
+alt:{b01:"Garderobe ar plauktiem",b02:"Otrā istaba",b03:"Otrā istaba ar darba galdu",b04:"Garderobe",b05:"Guļamistaba",b06:"Gaitenis",b07:"Gaitenis ar spoguļu bīdāmajām durvīm",b08:"Viesistaba un bāra lete",b09:"Bāra lete un virtuve",b10:"Viesistaba no virtuves puses",b11:"Viesistaba ar stūra dīvānu",b12:"Ēdamzona pie loga",b13:"Ēdamzona un plauktu siena",b14:"Viesistaba ar skatu uz virtuvi",b15:"Guļamistaba ar divguļamo gultu",b16:"Vannas istaba ar stūra vannu",b17:"Vannas istaba",b18:"Dubultā izlietne",b19:"Otrā vannas istaba ar dušu",b20:"Otrā vannas istaba",b21:"Saimniecības telpa ar gāzes katlu",b22:"Saimniecības telpa",b23:"Garderobe"},close:"Aizvērt",prev:"Iepriekšējā",next:"Nākamā"},
+en:{n1:"Apartment",n2:"Details",n4:"Costs",n5:"Photos",cta:"Book a viewing",cta2:"Book a viewing",cta3:"See photos",cta4:"Book a viewing",
+eyebrow:"For rent · Riga, city centre · Brīvības iela 73",h1:"A spacious apartment with two bathrooms next to the Dailes Theatre",
+sub:"113.9 m² on the third floor. A large living room with an open kitchen and bar counter, two bedrooms, a walk-in wardrobe and a utility room. Furnished and equipped.",
+price:"€1,250/month",price2:"€1,250/mo",pm2:"+ utilities · ~€11/m²",c1:"Let by owner",c2:"No agent fee",c3:"Furnished",c4:"Available now",
+s1:"total area",s2:"rooms",s3:"bathrooms",s4:"floor, no lift",s5v:"Gas",s5:"individual heating",s6v:"Vacant",s6:"move in straight away",
+int_l:"About",int_p:"A bright, spacious apartment in a pre-war building right in the centre of Riga. Herringbone parquet, high ceilings, a white brick wall and plenty of room. Furniture and appliances are in place, just move in.",
+ch1_l:"01 · Living room",ch1_h:"One big room for living",ch1_p:"Living room, dining area and kitchen share one bright space with windows to the street. A large corner sofa, a shelving wall and room to have friends over.",
+ch2_l:"02 · Kitchen and dining",ch2_h:"A bar counter and a dining table",ch2_p:"An open kitchen with a bar counter and high stools. Next to it, a dining table by the window. The kitchen comes with appliances.",
+ch3_l:"03 · Bedrooms",ch3_h:"Two separate rooms",ch3_p:"A bedroom with a double bed and a second room that works as a bedroom or a study. A walk-in wardrobe with shelving next door.",
+ch4_l:"04 · Bathrooms",ch4_h:"Two bathrooms",ch4_p:"One with a corner bath, bidet and double washbasin, the other with a shower and WC. No queue in the morning.",
+ch5_l:"05 · Storage",ch5_h:"Room for your things",ch5_p:"A hallway with mirrored sliding doors, a walk-in wardrobe with shelving and a utility room with washing machine, dryer and gas boiler.",
+d_l:"Details",d_h:"What to know before a viewing",k1:"Address",v1:"Brīvības iela 73, apt. 12, Riga (centre)",k2:"Area",v2:"113.9 m², 3rd floor, no lift in the building",
+k3:"Layout",v3:"3 rooms: living room with open kitchen and 2 bedrooms; 2 bathrooms, walk-in wardrobe, utility room, hallway",
+k4:"Building",v4:"Pre-war masonry building, historic staircase, courtyard entrance. Next to the Dailes Theatre",k5:"Finish",v5:"Herringbone parquet, high ceilings, white brick wall in the living room",
+k6:"Heating",v6:"Individual gas heating with its own boiler: you set the temperature and the bill",k7:"Furniture",v7:"Furnished and equipped: kitchen appliances, washing machine, dryer",
+k8:"Availability",v8:"Vacant, move in straight away",k9:"Term",v9:"Long-term let, 12 months minimum",k10:"Deposit",v10:"One month's rent",k11:"Pets",v11:"By agreement",k12:"Terms",v12:"Let directly by the owner, no agent, no fee",
+x_l:"Numbers",x_h:"What it costs to live here",x1_h:"Rent",x1_a:"Per month",x1_av:"+ utilities",x1_b:"Deposit",x1_bv:"€1,250",x1_p:"No agent fee: let by the owner.",
+x2_h:"Building management",x2_a:"Summer (July)",x2_b:"Winter (January)",x2_p:"From the building manager's 2026 invoices. Includes water, waste, staircase electricity and the repair fund.",
+x3_h:"Gas and electricity",x3_big:"~€200",x3_a:"All utilities, monthly average",x3_av:"year average",x3_b:"Gas in winter",x3_bv:"~€80–230",x3_c:"Gas in summer",x3_cv:"~€10–20",
+x3_p:"Gas and electricity by meter. Gas figures from 2024/25 bills; the winter bill depends on how warm you keep it.",
+g_l:"Photos",g_h:"All photos",map:"Location on the map ↗",k_l:"Viewing",k_h:"Book a viewing",k_p:"Let by the owner. Call or write to arrange a time. We reply in Latvian, English or Russian.",
+k_t:"Phone",k_e:"Email",copy:"Copy",copied:"Copied",foot:"Rent €1,250/month + utilities. Area from the property documents.",
+alt:{b01:"Walk-in wardrobe with shelving",b02:"Second room",b03:"Second room with desk",b04:"Wardrobe",b05:"Bedroom",b06:"Hallway",b07:"Hallway with mirrored sliding doors",b08:"Living room and bar counter",b09:"Bar counter and kitchen",b10:"Living room seen from the kitchen",b11:"Living room with corner sofa",b12:"Dining area by the window",b13:"Dining area and shelving wall",b14:"Living room looking towards the kitchen",b15:"Bedroom with double bed",b16:"Bathroom with corner bath",b17:"Bathroom",b18:"Double washbasin",b19:"Second bathroom with shower",b20:"Second bathroom",b21:"Utility room with gas boiler",b22:"Utility room",b23:"Wardrobe"},close:"Close",prev:"Previous",next:"Next"},
+ru:{n1:"Квартира",n2:"Детали",n4:"Расходы",n5:"Фото",cta:"Записаться на просмотр",cta2:"Записаться на просмотр",cta3:"Смотреть фото",cta4:"Просмотр",
+eyebrow:"Сдаётся · Рига, Центр · ул. Бривибас 73",h1:"Просторная квартира с двумя санузлами рядом с театром «Дайлес»",
+sub:"113,9 м², третий этаж. Большая гостиная с открытой кухней и барной стойкой, две спальни, гардеробная и хозяйственное помещение. Меблирована и оборудована.",
+price:"1 250 €/мес.",price2:"1 250 €/мес.",pm2:"+ коммунальные · ~11 €/м²",c1:"Сдаёт собственник",c2:"Без комиссии",c3:"С мебелью",c4:"Свободна сразу",
+s1:"общая площадь",s2:"комнаты",s3:"санузла",s4:"этаж, без лифта",s5v:"Газ",s5:"индивидуальное отопление",s6v:"Свободна",s6:"можно въезжать сразу",
+int_l:"О квартире",int_p:"Светлая просторная квартира в довоенном доме в самом центре Риги. Паркет «ёлочкой», высокие потолки, белая кирпичная стена и много места. Мебель и техника уже есть, остаётся въехать.",
+ch1_l:"01 · Гостиная",ch1_h:"Одно большое пространство для жизни",ch1_p:"Гостиная, столовая и кухня в одном светлом пространстве с окнами на улицу. Большой угловой диван, стена с полками и место, чтобы принимать гостей.",
+ch2_l:"02 · Кухня и столовая",ch2_h:"Барная стойка и обеденный стол",ch2_p:"Открытая кухня с барной стойкой и высокими стульями. Рядом обеденный стол у окна. Кухня оборудована техникой.",
+ch3_l:"03 · Спальни",ch3_h:"Две отдельные комнаты",ch3_p:"Спальня с двуспальной кроватью и вторая комната, которую можно использовать как спальню или кабинет. Рядом гардеробная с полками.",
+ch4_l:"04 · Санузлы",ch4_h:"Два санузла",ch4_p:"Один с угловой ванной, биде и двойной раковиной, второй с душем и туалетом. Утром не нужно ждать очереди.",
+ch5_l:"05 · Хранение",ch5_h:"Место для вещей",ch5_p:"Коридор с зеркальными раздвижными дверями, гардеробная с полками и хозяйственное помещение со стиральной машиной, сушилкой и газовым котлом.",
+d_l:"Детали",d_h:"Что важно знать до просмотра",k1:"Адрес",v1:"ул. Бривибас 73, кв. 12, Рига (Центр)",k2:"Площадь",v2:"113,9 м², 3-й этаж, в доме нет лифта",
+k3:"Планировка",v3:"3 комнаты: гостиная с открытой кухней и 2 спальни; 2 санузла, гардеробная, хозяйственное помещение, коридор",
+k4:"Дом",v4:"Довоенный каменный дом, историческая лестница, вход со двора. Рядом театр «Дайлес»",k5:"Отделка",v5:"Паркет «ёлочкой», высокие потолки, белая кирпичная стена в гостиной",
+k6:"Отопление",v6:"Индивидуальное газовое отопление с собственным котлом: температуру и счёт регулируете сами",k7:"Мебель",v7:"Меблирована и оборудована: кухонная техника, стиральная машина, сушилка",
+k8:"Доступность",v8:"Свободна, можно въезжать сразу",k9:"Срок",v9:"Долгосрочная аренда, от 12 месяцев",k10:"Залог",v10:"Месячная арендная плата",k11:"Животные",v11:"По договорённости",k12:"Условия",v12:"Сдаёт собственник, без посредников и комиссии",
+x_l:"Цифры",x_h:"Сколько стоит жить",x1_h:"Аренда",x1_a:"В месяц",x1_av:"+ коммунальные",x1_b:"Залог",x1_bv:"1 250 €",x1_p:"Без комиссии: сдаёт собственник.",
+x2_h:"Обслуживание дома",x2_a:"Летом (июль)",x2_b:"Зимой (январь)",x2_p:"По счетам управляющего за 2026 год. Включены вода, мусор, электричество на лестнице и ремонтный фонд.",
+x3_h:"Газ и электричество",x3_big:"~200 €",x3_a:"Все коммунальные, в среднем в месяц",x3_av:"среднее за год",x3_b:"Газ зимой",x3_bv:"~80–230 €",x3_c:"Газ летом",x3_cv:"~10–20 €",
+x3_p:"Газ и электричество по счётчикам. Суммы за газ по счетам 2024/25 года; зимний счёт зависит от того, насколько тепло вы держите.",
+g_l:"Фото",g_h:"Все фото",map:"Расположение на карте ↗",k_l:"Просмотр",k_h:"Запишитесь на просмотр",k_p:"Сдаёт собственник. Звоните или пишите, чтобы договориться о времени. Отвечаем на латышском, английском и русском.",
+k_t:"Телефон",k_e:"Эл. почта",copy:"Копировать",copied:"Скопировано",foot:"Аренда 1 250 €/мес. + коммунальные. Площадь по документам собственности.",
+alt:{b01:"Гардеробная с полками",b02:"Вторая комната",b03:"Вторая комната с рабочим столом",b04:"Гардероб",b05:"Спальня",b06:"Коридор",b07:"Коридор с зеркальными раздвижными дверями",b08:"Гостиная и барная стойка",b09:"Барная стойка и кухня",b10:"Гостиная со стороны кухни",b11:"Гостиная с угловым диваном",b12:"Столовая у окна",b13:"Столовая и стена с полками",b14:"Гостиная с видом на кухню",b15:"Спальня с двуспальной кроватью",b16:"Ванная с угловой ванной",b17:"Ванная",b18:"Двойная раковина",b19:"Второй санузел с душем",b20:"Второй санузел",b21:"Хозяйственное помещение с газовым котлом",b22:"Хозяйственное помещение",b23:"Гардероб"},close:"Закрыть",prev:"Предыдущая",next:"Следующая"}
+};
+let lang="lv";
+const gal=document.getElementById("gal");
+G.forEach(k=>{const b=document.createElement("button");b.type="button";b.className="shot";b.dataset.g=k;
+  const im=document.createElement("img");im.src=SRC(k);im.loading="lazy";im.dataset.k=k;b.appendChild(im);gal.appendChild(b);});
+const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),lbC=document.getElementById("lbC"),lbX=document.getElementById("lbX"),lbP=document.getElementById("lbP"),lbN=document.getElementById("lbN");
+function apply(l){lang=l;const d=T[l];document.documentElement.lang=l;
+  document.querySelectorAll("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(v!=null)el.textContent=v;});
+  document.querySelectorAll("img[data-k]").forEach(im=>{im.alt=d.alt[im.dataset.k]||"";im.parentElement.setAttribute("aria-label",im.alt);});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===l)));
+  lbX.setAttribute("aria-label",d.close);lbP.setAttribute("aria-label",d.prev);lbN.setAttribute("aria-label",d.next);
+  try{localStorage.setItem("b73lang",l)}catch(e){}}
+let cur=0,last=null;
+function show(){const k=G[cur];lbImg.src=SRC(k);lbImg.alt=T[lang].alt[k]||"";lbC.textContent=`${cur+1} / ${G.length} · `+lbImg.alt;}
+function open(k){last=document.activeElement;cur=Math.max(0,G.indexOf(k));show();lb.hidden=false;lbX.focus();}
+function close(){lb.hidden=true;if(last)last.focus();}
+document.addEventListener("click",e=>{const b=e.target.closest(".shot[data-g]");if(b){open(b.dataset.g);}});
+lbX.onclick=close;lbP.onclick=()=>{cur=(cur-1+G.length)%G.length;show();};lbN.onclick=()=>{cur=(cur+1)%G.length;show();};
+lb.addEventListener("click",e=>{if(e.target===lb)close();});
+document.addEventListener("keydown",e=>{if(lb.hidden)return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")lbP.click();if(e.key==="ArrowRight")lbN.click();});
+let tx=null;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",e=>{if(tx==null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)(dx<0?lbN:lbP).click();tx=null;});
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>apply(b.dataset.l)));
+document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",()=>{const el=document.getElementById(b.dataset.copy),t=el.textContent.trim();
+  const ok=()=>{b.textContent=T[lang].copied;setTimeout(()=>b.textContent=T[lang].copy,1600);};
+  const sel=()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok).catch(sel);else sel();}));
+let start="lv";const h=(location.hash||"").slice(1);
+if(T[h])start=h;else{try{const s=localStorage.getItem("b73lang");if(T[s])start=s;}catch(e){}}
+apply(start);
+</script>
+</body>
+</html>
